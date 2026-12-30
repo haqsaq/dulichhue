@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>VISIT HUE</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Be+Vietnam+Pro:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --tim: #5b2a86;
+            --vang: #f3c14f;
+            --nen: #fbf9f5;
+            --chu: #2a2430
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--nen);
+            color: var(--chu);
+            font: 16px/1.6 "Be Vietnam Pro", sans-serif
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Noto Serif", serif;
+            line-height: 1.3;
+            color: var(--tim)
+        }
+
+        a {
+            color: var(--tim)
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+            background: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 2
+        }
+
+        .brand {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            font-weight: 600;
+            text-decoration: none
+        }
+
+        .brand img {
+            width: 44px
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px
+        }
+
+        nav a {
+            text-decoration: none
+        }
+
+        nav a.on {
+            border-bottom: 3px solid var(--vang)
+        }
+
+        .page {
+            display: none
+        }
+
+        .page.on {
+            display: block
+        }
+
+        .hero {
+            min-height: 460px;
+            display: flex;
+            align-items: end;
+            padding: 5%;
+            background: linear-gradient(#0000 30%, #1d0b2ecc), url(kinhthanh.jpg) center/cover
+        }
+
+        .hero h1,
+        .hero p {
+            color: #fff;
+            margin: 0 0 10px
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.4rem)
+        }
+
+        section,
+        .title {
+            max-width: 1100px;
+            margin: auto;
+            padding: 24px 20px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px
+        }
+
+        article {
+            background: #fff;
+            border: 1px solid #eadfce;
+            border-radius: 10px;
+            overflow: hidden;
+            padding-bottom: 12px
+        }
+
+        article h3,
+        article p,
+        article>a {
+            margin: 10px 16px 0;
+            display: block
+        }
+
+        .ph {
+            height: 200px;
+            background: #eee3f3
+        }
+
+        .ph img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .ph img[src$="cahue.jpg"] {
+            object-fit: contain
+        }
+
+        .map {
+            display: block;
+            margin: 12px 16px 0;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 160px;
+            border: 0;
+            border-radius: 8px;
+            pointer-events: none
+        }
+
+        .map span {
+            display: block
+        }
+
+        .wide {
+            width: 100%;
+            border-radius: 10px
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--vang);
+            color: #2a1540;
+            border: 0;
+            border-radius: 6px;
+            padding: 10px 20px;
+            font: 600 1rem "Be Vietnam Pro", sans-serif;
+            cursor: pointer
+        }
+
+        .alt {
+            background: #eee3f3
+        }
+
+        form {
+            max-width: 420px;
+            margin: auto;
+            display: grid;
+            gap: 14px
+        }
+
+        input,
+        textarea {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbbfd4;
+            border-radius: 6px;
+            font: inherit
+        }
+
+        footer {
+            background: #241233;
+            color: #eee;
+            text-align: center;
+            padding: 28px;
+            margin-top: 32px
+        }
+    </style>
+</head>
+
+<body>
+    <header><a class="brand" href="#trang-chu"><img src="logo.png" alt="">VISIT HUE</a>
+        <nav><a href="#trang-chu">Trang chủ</a><a href="#dia-diem">Địa điểm</a><a href="#am-thuc">Ẩm thực</a><a
+                href="#gioi-thieu">Giới thiệu</a><a href="#lien-he">Liên hệ</a><a href="#dang-nhap">Đăng nhập</a></nav>
+    </header>
+    <main>
+        <div class="page" id="p-trang-chu">
+            <div class="hero">
+                <div>
+                    <h1>Khám phá Cố đô Huế</h1>
+                    <p>Di sản, ẩm thực và những đêm ca Huế bên sông Hương.</p><a class="btn" href="#dia-diem">Xem địa
+                        điểm</a>
+                </div>
+            </div>
+            <section>
+                <h2>Địa điểm nổi bật</h2>
+                <div class="grid">
+                    <article>
+                        <div class="ph"><img src="kinhthanh.jpg" alt="Đại Nội Huế"></div>
+                        <h3>Đại Nội Huế</h3>
+                        <p>Hoàng cung của triều Nguyễn, trung tâm quần thể di tích Cố đô.</p><a href="#chi-tiet">Xem chi
+                            tiết</a><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Đại Nội Huế"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="thienmu.jpg" alt="Chùa Thiên Mụ"></div>
+                        <h3>Chùa Thiên Mụ</h3>
+                        <p>Ngôi chùa cổ bên sông Hương với tháp Phước Duyên bảy tầng.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=Ch%C3%B9a+Thi%C3%AAn+M%E1%BB%A5%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=Ch%C3%B9a+Thi%C3%AAn+M%E1%BB%A5%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Chùa Thiên Mụ"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="lang-tu-duc.jpg" alt="Lăng Tự Đức"></div>
+                        <h3>Lăng Tự Đức</h3>
+                        <p>Khu lăng thơ mộng giữa rừng thông và hồ nước.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=L%C4%83ng+T%E1%BB%B1+%C4%90%E1%BB%A9c%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=L%C4%83ng+T%E1%BB%B1+%C4%90%E1%BB%A9c%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Lăng Tự Đức"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                </div>
+            </section>
+            <section>
+                <h2>Ẩm thực Huế</h2>
+                <div class="grid">
+                    <article>
+                        <div class="ph"><img src="comhen.jpg" alt="Cơm hến"></div>
+                        <h3>Cơm hến</h3>
+                        <p>Cơm nguội trộn hến xào, rau sống, tóp mỡ và ớt.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="bun-bo.jpg" alt="Bún bò Huế"></div>
+                        <h3>Bún bò Huế</h3>
+                        <p>Nước dùng đậm vị sả và mắm ruốc.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="banh-beo.jpg" alt="Bánh bèo"></div>
+                        <h3>Bánh bèo</h3>
+                        <p>Bánh hấp trong chén nhỏ, rắc tôm chấy.</p>
+                    </article>
+                </div>
+            </section>
+            <section>
+                <h2>Trải nghiệm văn hóa Huế</h2>
+                <div class="grid">
+                    <article>
+                        <div class="ph"><img src="cahue.jpg" alt="Ca Huế trên sông Hương"></div>
+                        <h3>Ca Huế trên sông Hương</h3>
+                        <p>Nghe ca Huế trên thuyền rồng vào buổi tối.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="nhanhac.jpg" alt="Lễ hội Festival Huế"></div>
+                        <h3>Lễ hội Festival Huế</h3>
+                        <p>Sân khấu nghệ thuật trước Ngọ Môn.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="nghile.jpg" alt="Nghi lễ cung đình"></div>
+                        <h3>Nghi lễ cung đình</h3>
+                        <p>Tái hiện lễ đổi gác tại Ngọ Môn.</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+        <div class="page" id="p-dia-diem">
+            <div class="title">
+                <h1>Địa điểm du lịch Huế</h1>
+                <p>Những nơi nên ghé khi đến Cố đô.</p>
+            </div>
+            <section>
+                <h2>Di tích và thắng cảnh</h2>
+                <div class="grid">
+                    <article>
+                        <div class="ph"><img src="kinhthanh.jpg" alt="Đại Nội Huế"></div>
+                        <h3>Đại Nội Huế</h3>
+                        <p>Hoàng cung của triều Nguyễn, trung tâm quần thể di tích Cố đô.</p><a href="#chi-tiet">Xem chi
+                            tiết</a><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Đại Nội Huế"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="thienmu.jpg" alt="Chùa Thiên Mụ"></div>
+                        <h3>Chùa Thiên Mụ</h3>
+                        <p>Ngôi chùa cổ bên sông Hương với tháp Phước Duyên bảy tầng.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=Ch%C3%B9a+Thi%C3%AAn+M%E1%BB%A5%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=Ch%C3%B9a+Thi%C3%AAn+M%E1%BB%A5%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Chùa Thiên Mụ"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="lang-tu-duc.jpg" alt="Lăng Tự Đức"></div>
+                        <h3>Lăng Tự Đức</h3>
+                        <p>Khu lăng thơ mộng giữa rừng thông và hồ nước.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=L%C4%83ng+T%E1%BB%B1+%C4%90%E1%BB%A9c%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=L%C4%83ng+T%E1%BB%B1+%C4%90%E1%BB%A9c%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Lăng Tự Đức"></iframe><span>Mở trong Google
+                                Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="lang-khai-dinh.jpg" alt="Lăng Khải Định"></div>
+                        <h3>Lăng Khải Định</h3>
+                        <p>Kiến trúc pha trộn Á – Âu, nội thất khảm sành sứ.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=L%C4%83ng+Kh%E1%BA%A3i+%C4%90%E1%BB%8Bnh%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=L%C4%83ng+Kh%E1%BA%A3i+%C4%90%E1%BB%8Bnh%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Lăng Khải Định"></iframe><span>Mở trong
+                                Google Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="lang-minh-mang.jpg" alt="Lăng Minh Mạng"></div>
+                        <h3>Lăng Minh Mạng</h3>
+                        <p>Bố cục đối xứng, hài hòa với cảnh quan sông núi.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=L%C4%83ng+Minh+M%E1%BA%A1ng%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=L%C4%83ng+Minh+M%E1%BA%A1ng%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Lăng Minh Mạng"></iframe><span>Mở trong
+                                Google Maps</span></a>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="cau-truong-tien.jpg" alt="Cầu Trường Tiền"></div>
+                        <h3>Cầu Trường Tiền</h3>
+                        <p>Cây cầu biểu tượng bắc qua sông Hương.</p><a class="map"
+                            href="https://www.google.com/maps/search/?api=1&query=C%E1%BA%A7u+Tr%C6%B0%E1%BB%9Dng+Ti%E1%BB%81n%2C+Hu%E1%BA%BF"
+                            target="_blank" rel="noopener"><iframe
+                                src="https://www.google.com/maps?q=C%E1%BA%A7u+Tr%C6%B0%E1%BB%9Dng+Ti%E1%BB%81n%2C+Hu%E1%BA%BF&output=embed"
+                                loading="lazy" tabindex="-1" title="Bản đồ Cầu Trường Tiền"></iframe><span>Mở trong
+                                Google Maps</span></a>
+                    </article>
+                </div>
+            </section>
+        </div>
+        <div class="page" id="p-chi-tiet">
+            <div class="title">
+                <h1>Đại Nội Huế</h1>
+                <p>Di sản trong Quần thể di tích Cố đô Huế được UNESCO ghi danh năm 1993.</p>
+            </div>
+            <section><img class="wide" src="kinhthanh.jpg" alt="Toàn cảnh Đại Nội">
+                <h2>Giới thiệu di sản</h2>
+                <p>Đại Nội gồm Hoàng thành và Tử Cấm Thành, nơi làm việc và sinh hoạt của vua triều Nguyễn. Cổng chính
+                    là Ngọ Môn.</p><img class="wide" src="nghile.jpg" alt="Nghi lễ tại Ngọ Môn">
+                <h2>Vị trí</h2><a class="map"
+                    href="https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF"
+                    target="_blank" rel="noopener"><iframe
+                        src="https://www.google.com/maps?q=%C4%90%E1%BA%A1i+N%E1%BB%99i+Hu%E1%BA%BF%2C+Hu%E1%BA%BF&output=embed"
+                        loading="lazy" tabindex="-1" title="Bản đồ Đại Nội Huế"></iframe><span>Mở trong Google
+                        Maps</span></a>
+            </section>
+        </div>
+        <div class="page" id="p-am-thuc">
+            <div class="title">
+                <h1>Tinh hoa ẩm thực Huế</h1>
+                <p>Món ngon dân dã và cung đình.</p>
+            </div>
+            <section>
+                <h2>Món nên thử</h2>
+                <div class="grid">
+                    <article>
+                        <div class="ph"><img src="comhen.jpg" alt="Cơm hến"></div>
+                        <h3>Cơm hến</h3>
+                        <p>Cơm nguội trộn hến xào, rau sống, tóp mỡ và ớt.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="bun-bo.jpg" alt="Bún bò Huế"></div>
+                        <h3>Bún bò Huế</h3>
+                        <p>Nước dùng đậm vị sả và mắm ruốc.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="banh-beo.jpg" alt="Bánh bèo"></div>
+                        <h3>Bánh bèo</h3>
+                        <p>Bánh hấp trong chén nhỏ, rắc tôm chấy.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="banh-nam.jpg" alt="Bánh nậm"></div>
+                        <h3>Bánh nậm</h3>
+                        <p>Bánh bột gạo gói lá dong, nhân tôm thịt.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="banh-khoai.jpg" alt="Bánh khoái"></div>
+                        <h3>Bánh khoái</h3>
+                        <p>Bánh chiên giòn, ăn kèm nước lèo.</p>
+                    </article>
+                    <article>
+                        <div class="ph"><img src="che-hue.jpg" alt="Chè Huế"></div>
+                        <h3>Chè Huế</h3>
+                        <p>Nhiều loại chè thanh ngọt kiểu cung đình và dân gian.</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+        <div class="page" id="p-gioi-thieu">
+            <div class="title">
+                <h1>Về VISIT HUE</h1>
+                <p>Trang giới thiệu du lịch, văn hóa và ẩm thực Huế.</p>
+            </div>
+            <section>
+                <h2>Giá trị cốt lõi</h2>
+                <div class="grid">
+                    <article>
+                        <h3>Tôn trọng di sản</h3>
+                        <p>Giới thiệu đúng và gìn giữ giá trị văn hóa.</p>
+                    </article>
+                    <article>
+                        <h3>Thông tin rõ ràng</h3>
+                        <p>Ngắn gọn, dễ tra cứu cho du khách.</p>
+                    </article>
+                    <article>
+                        <h3>Gắn với địa phương</h3>
+                        <p>Lan tỏa món ăn và nghề truyền thống Huế.</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+        <div class="page" id="p-lien-he">
+            <div class="title">
+                <h1>Liên hệ VISIT HUE</h1>
+                <p>Gửi câu hỏi cho chúng tôi.</p>
+            </div>
+            <section>
+                <form><label>Họ tên<input type="text" required></label><label>Email<input type="email"
+                            required></label><label>Nội dung<textarea rows="4" required></textarea></label><button
+                        class="btn">Gửi tin nhắn</button><output></output></form>
+            </section>
+        </div>
+        <div class="page" id="p-dang-nhap">
+            <div class="title">
+                <h1>Đăng nhập và đăng ký</h1>
+                <p>Bản mô phỏng, chưa lưu tài khoản.</p>
+            </div>
+            <section>
+                <form><label>Email<input type="email" required></label><label>Mật khẩu<input type="password"
+                            required></label><button class="btn">Đăng nhập</button><button class="btn alt">Đăng
+                        ký</button><output></output></form>
+            </section>
+        </div>
+    </main>
+    <footer>VISIT HUE, du lịch Cố đô Huế</footer>
+    <script>
+    </script>
+</body>
+
+</html>
